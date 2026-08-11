@@ -1,0 +1,15 @@
+name = str("Steven Jimenez")
+print (name)
+
+age = int(20)
+print(age)
+
+lbs = float(110.231)
+print(lbs)
+
+mode1 = True
+mode2 = False
+
+print(mode1)
+print(mode2)
+
