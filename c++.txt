@@ -2,10 +2,10 @@
 #include <string>
 
 int main() {
-    std::string name = "Josh Lumanog";
+    std::string name = "Steven Jimenez";
     std::cout << name << std::endl;
 
-    int age = 20;
+    int age = 19;
     std::cout << age << std::endl;
 
     double lbs = 110.231;
