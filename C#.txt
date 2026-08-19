@@ -14,9 +14,9 @@ public class HelloWorld
         Console.WriteLine(digits);
         
         bool happy = true;
-        bool Angry = false;
-        Console.WriteLine(Angry);
-        Console.WriteLine(Happy);
+        bool angry = false;
+        Console.WriteLine(angry);
+        Console.WriteLine(happy);
     }
 }
 
