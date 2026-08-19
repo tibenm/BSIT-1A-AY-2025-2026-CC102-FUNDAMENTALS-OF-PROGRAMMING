@@ -4,7 +4,7 @@ public class HelloWorld
 {
     public static void Main(string[] args)
     {
-        string name = "Josh Andrew B. Lumanog";
+        string name = "Steven Karl Jimenez";
         Console.WriteLine(name);
         
         int age = 20;
@@ -14,9 +14,9 @@ public class HelloWorld
         Console.WriteLine(digits);
         
         bool happy = true;
-        bool sad = false;
-        Console.WriteLine(happy);
-        Console.WriteLine(sad);
+        bool Angry = false;
+        Console.WriteLine(Angry);
+        Console.WriteLine(Happy);
     }
 }
 
